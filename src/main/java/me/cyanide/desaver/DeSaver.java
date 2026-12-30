@@ -16,7 +16,10 @@ public final class DeSaver extends JavaPlugin {
 
     @Override
     public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
-        sender.sendMessage(Component.text("fuckar"));
+        sender.sendMessage(Component.text(sender.toString()));
+        sender.sendMessage(Component.text(command.toString()));
+        sender.sendMessage(Component.text(label));
+        sender.sendMessage(Component.text(args.toString()));
         return true;
     }
 }

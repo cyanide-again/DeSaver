@@ -1,5 +1,5 @@
 name: DeSaver
-description: $description
+description: DeSave what once was Savered
 version: '${version}'
 
 main: me.cyanide.desaver.DeSaver
@@ -7,3 +7,7 @@ api-version: '26.3'
 load: POSTWORLD
 
 authors: [ cyanide_again ]
+
+commands:
+  desaver:
+    description: nope

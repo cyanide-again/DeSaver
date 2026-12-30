@@ -6,11 +6,17 @@ public final class DeSaver extends JavaPlugin {
 
     @Override
     public void onEnable() {
-        // Plugin startup logic
+        getCommand("desaver").setExecutor(this);
     }
 
     @Override
     public void onDisable() {
-        // Plugin shutdown logic
+        
+    }
+
+    @Override
+    public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
+        sender.sendMessage(Component.text("fuckar"));
+        return true;
     }
 }

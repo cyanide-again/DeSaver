@@ -1,0 +1,13 @@
+name: DeSaver
+description: DeSave what once was Savered
+version: '1.0.0'
+
+main: me.cyanide.desaver.DeSaver
+api-version: '26.3'
+load: POSTWORLD
+
+authors: [ cyanide_again ]
+
+commands:
+  desaver:
+    description: nope

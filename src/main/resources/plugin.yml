@@ -6,8 +6,4 @@ main: me.cyanide.desaver.DeSaver
 api-version: '26.3'
 load: POSTWORLD
 
-authors: [ cyanide_again ]
-
-commands:
-  desaver:
-    description: nope
+authors: [ cyanide_again, Flexan ]

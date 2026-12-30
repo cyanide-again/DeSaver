@@ -1,0 +1,6 @@
+# Enable or disable the plugin
+# When enabled the lobby world will not save any changes
+#enabled: true
+
+# Set the lobby world (cannot be level-name, most often "world")
+#lobby: MyLobby

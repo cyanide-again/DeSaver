@@ -1,0 +1,9 @@
+name: DeSaver
+description: $description
+version: '${version}'
+
+main: me.cyanide.desaver.DeSaver
+api-version: '26.3'
+load: POSTWORLD
+
+authors: [ cyanide_again ]
